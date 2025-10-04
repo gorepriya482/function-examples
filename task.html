@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Check</title>
+</head>
+<body>
+    <p id="result"></p> <!-- This is where the result will be shown -->
+    
+    <script>
+        var num = 10;  // You can change this number to test
+        
+        if (num > 0) {
+            document.getElementById("result").innerHTML = "Positive";
+        } else if (num < 0) {
+            document.getElementById("result").innerHTML = "Negative";
+        } else {
+            document.getElementById("result").innerHTML = "Zero";
+        }
+    </script>
+</body>
+</html>

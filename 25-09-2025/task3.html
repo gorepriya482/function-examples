@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2> first number greater than a certain value</h2>
+<p id="result"></p>
+
+
+<script>
+  let numbers = [3,7,2,9,5];
+  let target = 6;
+
+  let result = "No number greater than target";
+
+  for(let n of numbers) {
+    if(n > target) {
+      result = n;
+      break;
+    }
+  }
+     
+
+  
+   
+
+  
+  document.getElementById("result").textContent = result;
+</script>
+
+</body>
+</html>

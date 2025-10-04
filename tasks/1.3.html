@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div id="output"></div>
+
+<script>
+  var person = {
+    name: "Priya",
+    age: 22,
+    city: "Kolhapur"
+  };
+
+  var result = "";
+  for (var prop in person) {
+    result += prop + ": " + person[prop] + "<br>";
+  }
+
+  document.getElementById("output").innerHTML = result;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+Name: <input id="name" oninput="
+  document.getElementById('greet').textContent = this.value ? 'Hello ' + this.value : ''
+">
+
+<p id="greet"></p>
+
+</body>
+</html>

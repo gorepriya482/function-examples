@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Merged and Explained Function Examples</title>
+</head>
+<body>
+<script>
+  // === Regular Function Declarations ===
+
+  // 1. Regular Function Declaration — Checks if number is even
+  // This function takes a number and returns true if it's even, false otherwise
+  function isEven(num) {
+    return num % 2 === 0;
+  }
+  console.log("Regular Function 1 (isEven):", isEven(11)); // false
+
+  // second example - add
+  function add(a, b) {
+    return a + b;
+  }
+  console.log("Regular Function 2 (add):", add(10, 5)); // 15
+
+  // third example - greet
+  function greetSimple() {
+    return "Hello priya!";
+  }
+  console.log("Regular Function 3 (greetSimple):", greetSimple());  // Hello!
+
+
+  // Hoisting example 1 - greetHoisted
+  console.log("hoisted Function 1 (greetHoisted - hoisted):", greetHoisted());
+  function greetHoisted() {
+    return "Hi, I'm hoisted!";
+  }
+
+  // Hoisting example 2 - sayHello
+  console.log("hoisted Function 2(sayHello - hoisted):", sayHello());
+  function sayHello() {
+    return "Hi from hoisted function!";
+  }
+
+  // Hoisting example 3 - multiplyNumbers
+  console.log("hoisted function 3(multiplyNumbers - hoisted):", multiplyNumbers(3, 3));
+  function multiplyNumbers(a, b) {
+    return a * b;
+  }
+
+
+  // === Arrow Functions ===
+
+  // 2. Arrow Function — Returns the length of a string
+  // Arrow function that returns the length of the string passed to it
+  const getLength = str => str.length;
+  console.log("Arrow Function 1 (getLength):", getLength("Hello")); // 5
+
+  // second example - subtract
+  const subtract = (a, b) => {
+    return a - b;
+  };
+  console.log("Arrow Function 2 (subtract):", subtract(10, 3)); // 7
+
+  // third example - sayHi
+  const sayHiArrow = () => "Hi!";
+  console.log("Arrow Function 3 (sayHiArrow):", sayHiArrow());  // Hi!
+
+  // fourth example - multiplySimple
+  const multiplySimple = (x, y) => x * y;
+  console.log("Arrow Function 4 (multiplySimple):", multiplySimple(4, 5));  // 20
+
+
+  // === Named Function Expressions ===
+
+  // 3. Named Function Expression — Calculates factorial (recursive)
+  // Named function expression that calculates factorial of n recursively
+  const factorial = function fact(n) {
+    if (n <= 1) return 1;
+    return n * fact(n - 1);
+  };
+  console.log("Named Function Expression 1 (factorial):", factorial(5)); // 120
+
+  // second example - multiply
+  const multiplyNamed = function multiplyNumbers(a, b) {
+    return a * b;
+  };
+  console.log("Named Function Expression 2 (multiplyNamed):", multiplyNamed(4, 3)); // 12
+
+  // third example - divide
+  const divide = function div(a, b) {
+    if (b === 0) return "Error: divide by zero";
+    return a / b;
+  };
+  console.log("Named Function Expression 3 (divide):", divide(10, 2));  // 5
+
+  // fourth example - subtractSimple
+  const subtractSimple = function sub(a, b) {
+    return a - b;
+  };
+  console.log("Named Function Expression 4 (subtractSimple):", subtractSimple(7, 3));  // 4
+
+
+  // === Anonymous Function Expressions ===
+
+  // 4. Anonymous Function Expression — Returns a random number between 0 and 1
+  // Anonymous function assigned to a variable that returns a random number
+  const randomNum = function() {
+    return Math.random();
+  };
+  console.log("Anonymous Function 1 (randomNum):", randomNum());
+
+  // second example - greet
+  const greetAnon1 = function() {
+    return "Hello there priya!";
+  };
+  console.log("Anonymous Function 2 (greetAnon1):", greetAnon1()); // Hello there!
+
+  // third example - greetAnon
+  const greetAnon2 = function() {
+    return "Hello from anonymous!";
+  };
+  console.log("Anonymous Function 3 (greetAnon2):", greetAnon2());  // Hello from anonymous!
+
+  // fourth example - square
+  const square = function(x) {
+    return x * x;
+  };
+  console.log("Anonymous Function 4 (square):", square(6));  // 36
+
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="result"></p>
+
+<script>
+  let arr = [1, 2, 2, 3, 4, 4, 5];
+  let unique = [...new Set(arr)];  
+  document.getElementById("result").innerText = unique.join(", ");
+</script>
+
+</body>
+</html>

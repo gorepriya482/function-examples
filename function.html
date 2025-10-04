@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Function Examples</title>
+</head>
+<body>
+  <script>
+    // 1. Regular Function Declaration (Hoisted)
+    function addNumbers(a, b) {
+      return a + b;
+    }
+
+    document.body.innerHTML = "Addition Result: " + addNumbers(20, 5);
+    console.log("Addition (regular):", addNumbers(20, 5)); // 25
+
+    // 2. Hoisting Example
+    console.log("Subtraction (hoisted):", subtractNumbers(10, 5)); // 5
+
+    function subtractNumbers(a, b) {
+      return a - b;
+    }
+
+    console.log("Greet (hoisted):", greetUser()); // "Hello!"
+
+    function greetUser() {
+      return "Hello!";
+    }
+
+    // 3. Arrow Function
+    const addArrow = (a, b) => a + b;
+    console.log("Addition (arrow):", addArrow(5, 3)); // 8
+
+    // 4. Arrow Function with String
+    const greetArrow = (name) => {
+      return "Hello, " + name + "!";
+    };
+    console.log("Greet (arrow):", greetArrow("Alice")); // Hello, Alice!
+
+    // 5. Named Function Expression
+    const multiplyNumbers = function multiply(a, b) {
+      return a * b;
+    };
+    console.log("Multiplication (named expression):", multiplyNumbers(3, 4)); // 12
+
+    // 6. Named Function Expression - Division
+    const divideNumbers = function divide(a, b) {
+      if (b === 0) {
+        return "Error: Division by zero!";
+      }
+      return a / b;
+    };
+    console.log("Division 10 / 2:", divideNumbers(10, 2));  // 5
+    console.log("Division 10 / 0:", divideNumbers(10, 0));  // Error
+
+    // 7. Anonymous Function
+    const greetAnon1 = function() {
+      return "Hello there!";
+    };
+    console.log("Greet (anonymous 1):", greetAnon1()); // Hello there!
+
+    // 8. Another Anonymous Function
+    const greetAnon2 = function() {
+      return "Hello there, Priya!";
+    };
+    console.log("Greet (anonymous 2):", greetAnon2()); // Hello there, Priya!
+  </script>
+</body>
+</html>
